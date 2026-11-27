@@ -1,0 +1,47 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+# Dependencies & build outputs
+node_modules/
+dist/
+out/
+coverage/
+*.tsbuildinfo
+.eslintcache
+
+# Worktrees (project-local isolation)
+.worktrees/
+
+# Claude Code session artifacts (.claude/skills/ IS tracked — project skills)
+.claude/worktrees/
+.claude/settings.local.json
+.playwright-mcp
+
+# Logs & temp
+*.log
+*.tmp
+
+# Local env files (nothing in this project should ever need one — zero network)
+.env
+.env.*
+
+# OS cruft
+.DS_Store
+._*
+Thumbs.db
+
+# Editors
+.idea/
+.vscode/
+*.swp
+
+# Packaging artifacts
+*.tgz
+
+# graphify — track only what's needed for queries + --update (graph.json, manifest, AST cache)
+graphify-out/.graphify_*
+graphify-out/.needs_update
+graphify-out/cache/
+graphify-out/GRAPH_REPORT.md
+graphify-out/cost.json
+
+# graphify viz (generated, 1.7MB — skews GitHub language detection)
+graphify-out/graph.html

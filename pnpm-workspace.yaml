@@ -1,0 +1,17 @@
+packages:
+  - packages/*
+  - apps/*
+# Supply-chain protections (self-replicating npm-worm mitigations):
+# - allowBuilds: dependency lifecycle scripts are blocked by default; esbuild is
+#   the ONLY approved exception. Never broaden this list without an approved issue.
+# - minimumReleaseAge: refuse to install package versions younger than 1 day
+#   (1440 min). Compromised releases are usually yanked within hours/days; the
+#   cooldown means a freshly-published trojan version never reaches us.
+allowBuilds:
+  esbuild: true
+minimumReleaseAge: 1440
+overrides:
+  # Security fix (GHSA-gv7w-rqvm-qjhr high + GHSA-g7r4-m6w7-qqqr low): every
+  # esbuild < 0.28.1 is vulnerable, so force the patched 0.28.1 across all
+  # transitive users (tsup/vite/tsx/@yao-pkg/pkg). esbuild is dev-only.
+  esbuild: 0.28.1

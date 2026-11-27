@@ -1,0 +1,1447 @@
+{
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/.husky/_/applypatch-msg": {
+    "mtime": 1782082810.0473213,
+    "ast_hash": "0b71c2e7d39daa010985d529f1320b37",
+    "semantic_hash": "0b71c2e7d39daa010985d529f1320b37"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/.husky/_/commit-msg": {
+    "mtime": 1782082810.047058,
+    "ast_hash": "0b71c2e7d39daa010985d529f1320b37",
+    "semantic_hash": "0b71c2e7d39daa010985d529f1320b37"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/.husky/_/h": {
+    "mtime": 1782082810.0466628,
+    "ast_hash": "15239a01c5554e56ff745570fb583a91",
+    "semantic_hash": "15239a01c5554e56ff745570fb583a91"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/.husky/_/husky.sh": {
+    "mtime": 1782082810.048316,
+    "ast_hash": "13871d2ab13e8423790ecb2c01c78c18",
+    "semantic_hash": "13871d2ab13e8423790ecb2c01c78c18"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/.husky/_/post-applypatch": {
+    "mtime": 1782082810.0475159,
+    "ast_hash": "0b71c2e7d39daa010985d529f1320b37",
+    "semantic_hash": "0b71c2e7d39daa010985d529f1320b37"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/.husky/_/post-checkout": {
+    "mtime": 1782082810.0478752,
+    "ast_hash": "0b71c2e7d39daa010985d529f1320b37",
+    "semantic_hash": "0b71c2e7d39daa010985d529f1320b37"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/.husky/_/post-commit": {
+    "mtime": 1782082810.0472019,
+    "ast_hash": "0b71c2e7d39daa010985d529f1320b37",
+    "semantic_hash": "0b71c2e7d39daa010985d529f1320b37"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/.husky/_/post-merge": {
+    "mtime": 1782082810.0479374,
+    "ast_hash": "0b71c2e7d39daa010985d529f1320b37",
+    "semantic_hash": "0b71c2e7d39daa010985d529f1320b37"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/.husky/_/post-rewrite": {
+    "mtime": 1782082810.047804,
+    "ast_hash": "0b71c2e7d39daa010985d529f1320b37",
+    "semantic_hash": "0b71c2e7d39daa010985d529f1320b37"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/.husky/_/pre-applypatch": {
+    "mtime": 1782082810.0474043,
+    "ast_hash": "0b71c2e7d39daa010985d529f1320b37",
+    "semantic_hash": "0b71c2e7d39daa010985d529f1320b37"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/.husky/_/pre-auto-gc": {
+    "mtime": 1782082810.0481298,
+    "ast_hash": "0b71c2e7d39daa010985d529f1320b37",
+    "semantic_hash": "0b71c2e7d39daa010985d529f1320b37"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/.husky/_/pre-commit": {
+    "mtime": 1782082810.0467803,
+    "ast_hash": "0b71c2e7d39daa010985d529f1320b37",
+    "semantic_hash": "0b71c2e7d39daa010985d529f1320b37"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/.husky/_/pre-merge-commit": {
+    "mtime": 1782082810.0468533,
+    "ast_hash": "0b71c2e7d39daa010985d529f1320b37",
+    "semantic_hash": "0b71c2e7d39daa010985d529f1320b37"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/.husky/_/pre-push": {
+    "mtime": 1782082810.0479975,
+    "ast_hash": "0b71c2e7d39daa010985d529f1320b37",
+    "semantic_hash": "0b71c2e7d39daa010985d529f1320b37"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/.husky/_/pre-rebase": {
+    "mtime": 1782082810.047642,
+    "ast_hash": "0b71c2e7d39daa010985d529f1320b37",
+    "semantic_hash": "0b71c2e7d39daa010985d529f1320b37"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/.husky/_/prepare-commit-msg": {
+    "mtime": 1782082810.0469286,
+    "ast_hash": "0b71c2e7d39daa010985d529f1320b37",
+    "semantic_hash": "0b71c2e7d39daa010985d529f1320b37"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/.jscpd.json": {
+    "mtime": 1781273034.7455912,
+    "ast_hash": "0dec6597c35dfcff65e5dfff2fc545cd",
+    "semantic_hash": "0dec6597c35dfcff65e5dfff2fc545cd"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/.prettierrc.json": {
+    "mtime": 1781271475.7782218,
+    "ast_hash": "bf7951ab53914e5d162e30a42cc565f6",
+    "semantic_hash": "bf7951ab53914e5d162e30a42cc565f6"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/apps/cli/__tests__/e2e.test.ts": {
+    "mtime": 1781940445.221934,
+    "ast_hash": "433ceaa9b256cca32a07a579b6fb56a2",
+    "semantic_hash": "433ceaa9b256cca32a07a579b6fb56a2"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/apps/cli/__tests__/main.test.ts": {
+    "mtime": 1781797579.800539,
+    "ast_hash": "6eacdf3548e5c5e0a0e86d81abf2ee75",
+    "semantic_hash": "6eacdf3548e5c5e0a0e86d81abf2ee75"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/apps/cli/package.json": {
+    "mtime": 1781284383.2990737,
+    "ast_hash": "64f8232dea20963008e4a80d0f608eac",
+    "semantic_hash": "64f8232dea20963008e4a80d0f608eac"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/apps/cli/src/commands/adapters.ts": {
+    "mtime": 1781365412.2357838,
+    "ast_hash": "937cf9fd9704f1aa4a4ed7abc2543754",
+    "semantic_hash": "937cf9fd9704f1aa4a4ed7abc2543754"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/apps/cli/src/commands/complete.ts": {
+    "mtime": 1781273487.4130077,
+    "ast_hash": "9269bc1b53b5a7a5769f708228269cbd",
+    "semantic_hash": "9269bc1b53b5a7a5769f708228269cbd"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/apps/cli/src/commands/dex.ts": {
+    "mtime": 1781273476.1850052,
+    "ast_hash": "897ee927a0000bf7514dea8479ab5f01",
+    "semantic_hash": "897ee927a0000bf7514dea8479ab5f01"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/apps/cli/src/commands/index.ts": {
+    "mtime": 1781890575.3692594,
+    "ast_hash": "91b62f8e4b8e16f6d6d1150cb3447354",
+    "semantic_hash": "91b62f8e4b8e16f6d6d1150cb3447354"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/apps/cli/src/commands/init.ts": {
+    "mtime": 1781890575.3697248,
+    "ast_hash": "8c0427088091b452cd4398d41f5c0860",
+    "semantic_hash": "8c0427088091b452cd4398d41f5c0860"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/apps/cli/src/commands/shell.ts": {
+    "mtime": 1781892329.1238809,
+    "ast_hash": "d684cddf766ed106e7874a47f7ca086e",
+    "semantic_hash": "d684cddf766ed106e7874a47f7ca086e"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/apps/cli/src/commands/status.ts": {
+    "mtime": 1781273470.2495995,
+    "ast_hash": "39692ce00cb1aa7d1147a9985a66a8d6",
+    "semantic_hash": "39692ce00cb1aa7d1147a9985a66a8d6"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/apps/cli/src/commands/watch.ts": {
+    "mtime": 1781273501.0419345,
+    "ast_hash": "6235f6c3028ce8a0e1e68c2c7371730d",
+    "semantic_hash": "6235f6c3028ce8a0e1e68c2c7371730d"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/apps/cli/src/helpers/args.ts": {
+    "mtime": 1781890575.3707213,
+    "ast_hash": "92ae3aa33f0f9afd2bf353441334235c",
+    "semantic_hash": "92ae3aa33f0f9afd2bf353441334235c"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/apps/cli/src/main.ts": {
+    "mtime": 1781890575.3720706,
+    "ast_hash": "0b2b0af6f9e4006b88aea54c4559abf9",
+    "semantic_hash": "0b2b0af6f9e4006b88aea54c4559abf9"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/apps/cli/src/services/catchup.ts": {
+    "mtime": 1781744905.206588,
+    "ast_hash": "05f6234483e7c45e1ce289fe73068ce5",
+    "semantic_hash": "05f6234483e7c45e1ce289fe73068ce5"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/apps/cli/src/services/shell-host.ts": {
+    "mtime": 1781969264.0689812,
+    "ast_hash": "4f3a2f949c318e51c4d13a0ff43b583d",
+    "semantic_hash": "4f3a2f949c318e51c4d13a0ff43b583d"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/apps/cli/src/stores/atomic.ts": {
+    "mtime": 1781365412.2378767,
+    "ast_hash": "f401df68bd030108b8204198f0ff1472",
+    "semantic_hash": "f401df68bd030108b8204198f0ff1472"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/apps/cli/src/stores/checkpoints.ts": {
+    "mtime": 1781287481.288713,
+    "ast_hash": "12996ea5e54c1c707c59e70c8e7f1060",
+    "semantic_hash": "12996ea5e54c1c707c59e70c8e7f1060"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/apps/cli/src/stores/config.ts": {
+    "mtime": 1781969289.4971402,
+    "ast_hash": "9dde3a3840bfe8adab053c918eea1483",
+    "semantic_hash": "9dde3a3840bfe8adab053c918eea1483"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/apps/cli/src/stores/index.ts": {
+    "mtime": 1781969302.1987505,
+    "ast_hash": "85735f9925669360ba8acd23962e6ce8",
+    "semantic_hash": "85735f9925669360ba8acd23962e6ce8"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/apps/cli/src/stores/state.ts": {
+    "mtime": 1781940155.3379762,
+    "ast_hash": "112b9be7351ac25d4705062a7696bf12",
+    "semantic_hash": "112b9be7351ac25d4705062a7696bf12"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/apps/cli/tools/frame-svg.ts": {
+    "mtime": 1781280436.8548267,
+    "ast_hash": "f23f407398435d5e9a054c9908007d51",
+    "semantic_hash": "f23f407398435d5e9a054c9908007d51"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/apps/cli/tools/render-page-preview.ts": {
+    "mtime": 1781440150.8921907,
+    "ast_hash": "d1c5dd8fe30b6acafd8a7034d555c694",
+    "semantic_hash": "d1c5dd8fe30b6acafd8a7034d555c694"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/apps/cli/tools/render-readme-gif.ts": {
+    "mtime": 1781440150.8925445,
+    "ast_hash": "462a404c40d263de51c8abe22827e46a",
+    "semantic_hash": "462a404c40d263de51c8abe22827e46a"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/apps/cli/tsconfig.json": {
+    "mtime": 1781274505.3465586,
+    "ast_hash": "792028f826b83efde9ce5ce0d21a8901",
+    "semantic_hash": "792028f826b83efde9ce5ce0d21a8901"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/apps/cli/tsup.config.ts": {
+    "mtime": 1781286883.374404,
+    "ast_hash": "c35105added5d7336dbd7b38b602b54b",
+    "semantic_hash": "c35105added5d7336dbd7b38b602b54b"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/eslint.config.js": {
+    "mtime": 1781433189.0490322,
+    "ast_hash": "de4e6439473a9b2ac99aa4012ba52fe6",
+    "semantic_hash": "de4e6439473a9b2ac99aa4012ba52fe6"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/package.json": {
+    "mtime": 1782001571.2455792,
+    "ast_hash": "47f81aa1549c7742824d33925d812e2a",
+    "semantic_hash": "47f81aa1549c7742824d33925d812e2a"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/adapters/__tests__/claude-code.test.ts": {
+    "mtime": 1781365412.2400975,
+    "ast_hash": "2763f3ae620cd7cdae5f5ebdf75e1bb3",
+    "semantic_hash": "2763f3ae620cd7cdae5f5ebdf75e1bb3"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/adapters/package.json": {
+    "mtime": 1781271475.781784,
+    "ast_hash": "e6efb60b917be05b19766a1448a7b15f",
+    "semantic_hash": "e6efb60b917be05b19766a1448a7b15f"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/adapters/src/claude-code/index.ts": {
+    "mtime": 1781365412.2410371,
+    "ast_hash": "989c96c7facaed332fad971c193bd2fa",
+    "semantic_hash": "989c96c7facaed332fad971c193bd2fa"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/adapters/src/claude-code/parse.ts": {
+    "mtime": 1781288089.7848442,
+    "ast_hash": "8fb2c83e3282663967ff321dde1c13ed",
+    "semantic_hash": "8fb2c83e3282663967ff321dde1c13ed"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/adapters/src/helpers/jsonl.ts": {
+    "mtime": 1781273499.183367,
+    "ast_hash": "11cf61da465508fd2c120faedeb392de",
+    "semantic_hash": "11cf61da465508fd2c120faedeb392de"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/adapters/src/index.ts": {
+    "mtime": 1781569644.9607556,
+    "ast_hash": "988c4a5655bea4c79f56afbcee27d256",
+    "semantic_hash": "988c4a5655bea4c79f56afbcee27d256"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/adapters/tsconfig.json": {
+    "mtime": 1781274505.3463995,
+    "ast_hash": "792028f826b83efde9ce5ce0d21a8901",
+    "semantic_hash": "792028f826b83efde9ce5ce0d21a8901"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/content/__tests__/content-pack.test.ts": {
+    "mtime": 1781942082.5722547,
+    "ast_hash": "7e3d0f47ef3277a8f71829a02cc8c86b",
+    "semantic_hash": "7e3d0f47ef3277a8f71829a02cc8c86b"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/content/__tests__/registry-freeze.test.ts": {
+    "mtime": 1781572607.550896,
+    "ast_hash": "be7866901052d76716ddd58a61c01429",
+    "semantic_hash": "be7866901052d76716ddd58a61c01429"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/content/content/achievements.json": {
+    "mtime": 1781944965.0215952,
+    "ast_hash": "cc67d6a1149773bde0df9040ef309c84",
+    "semantic_hash": "cc67d6a1149773bde0df9040ef309c84"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/content/content/fusion-pools.json": {
+    "mtime": 1781274908.7234511,
+    "ast_hash": "d0283273bf4e69c5791f8c3389fff690",
+    "semantic_hash": "d0283273bf4e69c5791f8c3389fff690"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/content/content/habitats.json": {
+    "mtime": 1781941959.6455224,
+    "ast_hash": "e753c3832ae50265fb1968194bad40f7",
+    "semantic_hash": "e753c3832ae50265fb1968194bad40f7"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/content/content/models.json": {
+    "mtime": 1781481073.5863955,
+    "ast_hash": "91b08303b18f45b5daa81c799902d778",
+    "semantic_hash": "91b08303b18f45b5daa81c799902d778"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/content/content/patterns.json": {
+    "mtime": 1781271475.7838447,
+    "ast_hash": "971da1d8c3add216c4371cabb468bc33",
+    "semantic_hash": "971da1d8c3add216c4371cabb468bc33"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/content/content/registry-freeze.json": {
+    "mtime": 1781942046.2118428,
+    "ast_hash": "fb7b3fd947ba5611570d135bb95d2d56",
+    "semantic_hash": "fb7b3fd947ba5611570d135bb95d2d56"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/content/content/species.json": {
+    "mtime": 1781663289.8461678,
+    "ast_hash": "dbf3b2ae8f1a3abfa40766655be4e123",
+    "semantic_hash": "dbf3b2ae8f1a3abfa40766655be4e123"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/content/content/sprites.json": {
+    "mtime": 1781942114.328282,
+    "ast_hash": "0a895bd6877ea474dd439135dbe0056f",
+    "semantic_hash": "0a895bd6877ea474dd439135dbe0056f"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/content/content/traits.json": {
+    "mtime": 1781271475.7848928,
+    "ast_hash": "5a3b8afe2c7e2b8a9b8b3ec6f8a7cef3",
+    "semantic_hash": "5a3b8afe2c7e2b8a9b8b3ec6f8a7cef3"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/content/content/trinkets.json": {
+    "mtime": 1781941977.5317903,
+    "ast_hash": "af6ba8f9bfe94313b1b0572a0d61afb3",
+    "semantic_hash": "af6ba8f9bfe94313b1b0572a0d61afb3"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/content/package.json": {
+    "mtime": 1781271475.7851796,
+    "ast_hash": "d77d2f2e945f5b39fb6e9bb0c41110b1",
+    "semantic_hash": "d77d2f2e945f5b39fb6e9bb0c41110b1"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/content/src/index.ts": {
+    "mtime": 1781744905.2090402,
+    "ast_hash": "77da3e7cb00dd30c0f16e655c7c20d4e",
+    "semantic_hash": "77da3e7cb00dd30c0f16e655c7c20d4e"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/content/src/models.ts": {
+    "mtime": 1781481073.5867834,
+    "ast_hash": "a075eda77574430c6f384807aba8d1fe",
+    "semantic_hash": "a075eda77574430c6f384807aba8d1fe"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/content/src/validate.ts": {
+    "mtime": 1781941627.9087968,
+    "ast_hash": "05c0d3bd4de7cf9a13b03bd7a2b7cb5e",
+    "semantic_hash": "05c0d3bd4de7cf9a13b03bd7a2b7cb5e"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/content/tools/designs/aether.ts": {
+    "mtime": 1781663289.8559246,
+    "ast_hash": "47bc78b23d4fa7fb13b327e0d490498a",
+    "semantic_hash": "47bc78b23d4fa7fb13b327e0d490498a"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/content/tools/designs/cipher.ts": {
+    "mtime": 1781663289.8573666,
+    "ast_hash": "531372c723ab6d10db31aee11e47407f",
+    "semantic_hash": "531372c723ab6d10db31aee11e47407f"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/content/tools/designs/scenes.ts": {
+    "mtime": 1781942212.121203,
+    "ast_hash": "a53405b8404430c075ed61188a6122b0",
+    "semantic_hash": "a53405b8404430c075ed61188a6122b0"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/content/tools/gen-sprites.ts": {
+    "mtime": 1781526965.9506652,
+    "ast_hash": "bf95fa90327f15e7d2e140f4189fbb41",
+    "semantic_hash": "bf95fa90327f15e7d2e140f4189fbb41"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/content/tools/preview-sprite.ts": {
+    "mtime": 1781526965.9515228,
+    "ast_hash": "df868ee923a8b44973578187647368ab",
+    "semantic_hash": "df868ee923a8b44973578187647368ab"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/content/tools/sprite-lib.ts": {
+    "mtime": 1781663289.8599255,
+    "ast_hash": "25d51e25efa3ab4662865901ac78e276",
+    "semantic_hash": "25d51e25efa3ab4662865901ac78e276"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/content/tsconfig.json": {
+    "mtime": 1781274505.346481,
+    "ast_hash": "fee2e8b075d0e94d33a40f0b4b563493",
+    "semantic_hash": "fee2e8b075d0e94d33a40f0b4b563493"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/core/__tests__/cycle.test.ts": {
+    "mtime": 1781796453.0165892,
+    "ast_hash": "1c1814342697713ca754a76c777b0ff3",
+    "semantic_hash": "1c1814342697713ca754a76c777b0ff3"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/core/__tests__/engine.test.ts": {
+    "mtime": 1781796453.0170333,
+    "ast_hash": "da98d93042cebc903e3ed378c0487314",
+    "semantic_hash": "da98d93042cebc903e3ed378c0487314"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/core/__tests__/fixture.ts": {
+    "mtime": 1781887222.8094685,
+    "ast_hash": "e352a8e665b6e3ba0971cfbab4143031",
+    "semantic_hash": "e352a8e665b6e3ba0971cfbab4143031"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/core/__tests__/molt-eval.test.ts": {
+    "mtime": 1781569644.961539,
+    "ast_hash": "9a051065b7beb2e83836eb4a9c63be9d",
+    "semantic_hash": "9a051065b7beb2e83836eb4a9c63be9d"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/core/__tests__/rng.test.ts": {
+    "mtime": 1781273783.482367,
+    "ast_hash": "e1f654667f4ff2a7d5b0b57376f1bfe1",
+    "semantic_hash": "e1f654667f4ff2a7d5b0b57376f1bfe1"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/core/package.json": {
+    "mtime": 1781271475.786248,
+    "ast_hash": "8465270b1f4259ec077f212eefbbe712",
+    "semantic_hash": "8465270b1f4259ec077f212eefbbe712"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/core/src/cycle/dynamic.ts": {
+    "mtime": 1781274171.958347,
+    "ast_hash": "ec976f4de1b198aaf8e855b366890b03",
+    "semantic_hash": "ec976f4de1b198aaf8e855b366890b03"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/core/src/cycle/index.ts": {
+    "mtime": 1781935676.8678317,
+    "ast_hash": "a74b5a1f628b40590ebe4d9dcf6e6b61",
+    "semantic_hash": "a74b5a1f628b40590ebe4d9dcf6e6b61"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/core/src/cycle/static.ts": {
+    "mtime": 1781273464.6553826,
+    "ast_hash": "9e44e4b8fe499eef3675660ffe707d3c",
+    "semantic_hash": "9e44e4b8fe499eef3675660ffe707d3c"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/core/src/cycle/windows.ts": {
+    "mtime": 1781796453.0175607,
+    "ast_hash": "c169be74367899f12a1ef9e3780b4036",
+    "semantic_hash": "c169be74367899f12a1ef9e3780b4036"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/core/src/engine/achievements.ts": {
+    "mtime": 1781941540.9801488,
+    "ast_hash": "fc51a2671bddddec1e75a2566797bb06",
+    "semantic_hash": "fc51a2671bddddec1e75a2566797bb06"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/core/src/engine/baseline.ts": {
+    "mtime": 1781940839.478375,
+    "ast_hash": "20282806a495b4e632451e79bae412da",
+    "semantic_hash": "20282806a495b4e632451e79bae412da"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/core/src/engine/branches.ts": {
+    "mtime": 1781273632.2818136,
+    "ast_hash": "59dacd2aa99cd8e989bb6b67b3cb7e9e",
+    "semantic_hash": "59dacd2aa99cd8e989bb6b67b3cb7e9e"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/core/src/engine/completion.ts": {
+    "mtime": 1781273640.670832,
+    "ast_hash": "955722046b34af0232eda9c43df9532e",
+    "semantic_hash": "955722046b34af0232eda9c43df9532e"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/core/src/engine/constants.ts": {
+    "mtime": 1781940047.8250642,
+    "ast_hash": "9b93da7dcbbd9399825eee416f96cc84",
+    "semantic_hash": "9b93da7dcbbd9399825eee416f96cc84"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/core/src/engine/grades.ts": {
+    "mtime": 1781538982.737583,
+    "ast_hash": "4c49d9d737c9706026f67f2270852415",
+    "semantic_hash": "4c49d9d737c9706026f67f2270852415"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/core/src/engine/houses.ts": {
+    "mtime": 1781744905.2099845,
+    "ast_hash": "f9b4633d3ed843461f7a4be18e2602b0",
+    "semantic_hash": "f9b4633d3ed843461f7a4be18e2602b0"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/core/src/engine/index.ts": {
+    "mtime": 1781942163.0206199,
+    "ast_hash": "8ac1ceda54a546c3242c79fad3936f6d",
+    "semantic_hash": "8ac1ceda54a546c3242c79fad3936f6d"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/core/src/engine/rebirth.ts": {
+    "mtime": 1781737579.5186658,
+    "ast_hash": "cfcfa067c977726691900c1a35e7deca",
+    "semantic_hash": "cfcfa067c977726691900c1a35e7deca"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/core/src/engine/state.ts": {
+    "mtime": 1781940603.7607737,
+    "ast_hash": "ec823cc15bebba83b790ca8dcceded5e",
+    "semantic_hash": "ec823cc15bebba83b790ca8dcceded5e"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/core/src/evaluation/index.ts": {
+    "mtime": 1781374205.8711736,
+    "ast_hash": "30da95aa9518861e76eab6c8540426d8",
+    "semantic_hash": "30da95aa9518861e76eab6c8540426d8"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/core/src/evaluation/modifier.ts": {
+    "mtime": 1781273555.4993057,
+    "ast_hash": "d1a5399fe94c29a8f97eef814f0f1a6b",
+    "semantic_hash": "d1a5399fe94c29a8f97eef814f0f1a6b"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/core/src/evaluation/signals.ts": {
+    "mtime": 1781538794.5300257,
+    "ast_hash": "e69a0aba150899c4508da0fa4e9619e7",
+    "semantic_hash": "e69a0aba150899c4508da0fa4e9619e7"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/core/src/evaluation/traits.ts": {
+    "mtime": 1781273544.0396264,
+    "ast_hash": "db0cffbdf2973e4e7f5d0dc8cda230cf",
+    "semantic_hash": "db0cffbdf2973e4e7f5d0dc8cda230cf"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/core/src/helpers/rng.ts": {
+    "mtime": 1781273448.6139176,
+    "ast_hash": "6845983e4a4e1193a7aae3e78fe0b474",
+    "semantic_hash": "6845983e4a4e1193a7aae3e78fe0b474"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/core/src/index.ts": {
+    "mtime": 1781941569.8402343,
+    "ast_hash": "c6e4b6536e3766011c9123fcd303cf52",
+    "semantic_hash": "c6e4b6536e3766011c9123fcd303cf52"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/core/src/types.ts": {
+    "mtime": 1781943022.5274448,
+    "ast_hash": "72f6eb7a4027ca87adbdbc282de7e784",
+    "semantic_hash": "72f6eb7a4027ca87adbdbc282de7e784"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/core/tsconfig.json": {
+    "mtime": 1781274505.3460639,
+    "ast_hash": "792028f826b83efde9ce5ce0d21a8901",
+    "semantic_hash": "792028f826b83efde9ce5ce0d21a8901"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/tui/__tests__/buffer.test.ts": {
+    "mtime": 1781370358.437532,
+    "ast_hash": "21c8e21372969a838879632188f986fd",
+    "semantic_hash": "21c8e21372969a838879632188f986fd"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/tui/__tests__/color.test.ts": {
+    "mtime": 1781273772.9958038,
+    "ast_hash": "2dbe23f57a470616076cb4d71b032641",
+    "semantic_hash": "2dbe23f57a470616076cb4d71b032641"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/tui/__tests__/fixtures.ts": {
+    "mtime": 1781943344.5353706,
+    "ast_hash": "3bcbd2d607f9b256cba93f9f0e533bc1",
+    "semantic_hash": "3bcbd2d607f9b256cba93f9f0e533bc1"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/tui/__tests__/golden.test.ts": {
+    "mtime": 1781943369.874541,
+    "ast_hash": "e829a223b2c64be3e091af257275c433",
+    "semantic_hash": "e829a223b2c64be3e091af257275c433"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/tui/__tests__/hit.test.ts": {
+    "mtime": 1781273776.6188993,
+    "ast_hash": "b636a3fd6ca6da1b1265badd4650b7cc",
+    "semantic_hash": "b636a3fd6ca6da1b1265badd4650b7cc"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/tui/__tests__/input.test.ts": {
+    "mtime": 1781273780.1307364,
+    "ast_hash": "50a309082b459193d7347f5e1c2c6091",
+    "semantic_hash": "50a309082b459193d7347f5e1c2c6091"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/tui/__tests__/layout.test.ts": {
+    "mtime": 1781792260.9730706,
+    "ast_hash": "8b4e31092e130e84a3d1cef889c673bb",
+    "semantic_hash": "8b4e31092e130e84a3d1cef889c673bb"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/tui/__tests__/shell.test.ts": {
+    "mtime": 1781892329.1258652,
+    "ast_hash": "7fd74209c4d372dc6af457f914f477b6",
+    "semantic_hash": "7fd74209c4d372dc6af457f914f477b6"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/tui/__tests__/sprite.test.ts": {
+    "mtime": 1781666507.3081517,
+    "ast_hash": "f13d95e05901d0398bc170db4960706f",
+    "semantic_hash": "f13d95e05901d0398bc170db4960706f"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/tui/__tests__/status.test.ts": {
+    "mtime": 1781273795.2112877,
+    "ast_hash": "af154c953080962785f19736bac851d3",
+    "semantic_hash": "af154c953080962785f19736bac851d3"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/tui/package.json": {
+    "mtime": 1781271475.788204,
+    "ast_hash": "ed88afe3e8fb3c21fcf4c78ccdaebcb1",
+    "semantic_hash": "ed88afe3e8fb3c21fcf4c78ccdaebcb1"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/tui/src/helpers/lookup.ts": {
+    "mtime": 1781890575.3764565,
+    "ast_hash": "4762c5995f9f71290d737b2486559954",
+    "semantic_hash": "4762c5995f9f71290d737b2486559954"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/tui/src/helpers/status.ts": {
+    "mtime": 1781273605.8879921,
+    "ast_hash": "b41ddfc0ba26206c5a2f11d7f87b37a3",
+    "semantic_hash": "b41ddfc0ba26206c5a2f11d7f87b37a3"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/tui/src/index.ts": {
+    "mtime": 1782084660.9063241,
+    "ast_hash": "3e3bcbeb1c69604011c154ced9241ba3",
+    "semantic_hash": "3e3bcbeb1c69604011c154ced9241ba3"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/tui/src/pages/dex.ts": {
+    "mtime": 1781943257.2084231,
+    "ast_hash": "4791b28448ffc1a9ee56ef8d1c6d1c32",
+    "semantic_hash": "4791b28448ffc1a9ee56ef8d1c6d1c32"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/tui/src/pages/pet.ts": {
+    "mtime": 1781887243.8102877,
+    "ast_hash": "223d5e488f0a6f18b34a44bcee50fb23",
+    "semantic_hash": "223d5e488f0a6f18b34a44bcee50fb23"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/tui/src/pages/types.ts": {
+    "mtime": 1782084660.9088273,
+    "ast_hash": "321c00d78228fc93263c91522425b93c",
+    "semantic_hash": "321c00d78228fc93263c91522425b93c"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/tui/src/render/buffer.ts": {
+    "mtime": 1781370358.4390354,
+    "ast_hash": "a243b2dcd90bb50a520f4720c153a040",
+    "semantic_hash": "a243b2dcd90bb50a520f4720c153a040"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/tui/src/render/frame.ts": {
+    "mtime": 1781935676.8718925,
+    "ast_hash": "68fcdf46ada09671af69b864e371886f",
+    "semantic_hash": "68fcdf46ada09671af69b864e371886f"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/tui/src/render/hit.ts": {
+    "mtime": 1781273549.4908483,
+    "ast_hash": "416aba77024ee164538310628e38b987",
+    "semantic_hash": "416aba77024ee164538310628e38b987"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/tui/src/render/layout.ts": {
+    "mtime": 1781792328.15756,
+    "ast_hash": "78706866f0b5ebb4f7f47df2d1348fa8",
+    "semantic_hash": "78706866f0b5ebb4f7f47df2d1348fa8"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/tui/src/render/sprite.ts": {
+    "mtime": 1781666507.3096745,
+    "ast_hash": "fe6ff4129224b6cd7e69f09e07f5d6a3",
+    "semantic_hash": "fe6ff4129224b6cd7e69f09e07f5d6a3"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/tui/src/shell.ts": {
+    "mtime": 1782084660.909434,
+    "ast_hash": "a3cb4261ffccbbe762577ccbcbb2b189",
+    "semantic_hash": "a3cb4261ffccbbe762577ccbcbb2b189"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/tui/src/terminal/ansi.ts": {
+    "mtime": 1781892329.1274345,
+    "ast_hash": "960a477ece12da9073faa57a6766633d",
+    "semantic_hash": "960a477ece12da9073faa57a6766633d"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/tui/src/terminal/input.ts": {
+    "mtime": 1781273467.8698614,
+    "ast_hash": "2877b05ff229ae9b81758ec25378f87a",
+    "semantic_hash": "2877b05ff229ae9b81758ec25378f87a"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/tui/tsconfig.json": {
+    "mtime": 1781274505.346317,
+    "ast_hash": "792028f826b83efde9ce5ce0d21a8901",
+    "semantic_hash": "792028f826b83efde9ce5ce0d21a8901"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/scripts/check-commit-msg.mjs": {
+    "mtime": 1781275753.6430447,
+    "ast_hash": "3fff92ad0c18120ada8c0bcfb82ecfd3",
+    "semantic_hash": "3fff92ad0c18120ada8c0bcfb82ecfd3"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/scripts/check-kebab-case.sh": {
+    "mtime": 1781276177.194039,
+    "ast_hash": "5b5213dda531693763a72f7ad9256a7e",
+    "semantic_hash": "5b5213dda531693763a72f7ad9256a7e"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/scripts/check-runtime-deps.sh": {
+    "mtime": 1781271798.7425034,
+    "ast_hash": "65d780358d72ca296eaf83c4e07124a6",
+    "semantic_hash": "65d780358d72ca296eaf83c4e07124a6"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/scripts/check-spoilers.sh": {
+    "mtime": 1781275980.440364,
+    "ast_hash": "ce41643518952949533e11d35029449c",
+    "semantic_hash": "ce41643518952949533e11d35029449c"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/scripts/check-workflow-pins.sh": {
+    "mtime": 1781274457.6446483,
+    "ast_hash": "329c7cd15222d58a0d163e3942593c6a",
+    "semantic_hash": "329c7cd15222d58a0d163e3942593c6a"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/scripts/check-zero-network.sh": {
+    "mtime": 1781433189.0523577,
+    "ast_hash": "1088c63fe697445ec9ef1e15bb7310b5",
+    "semantic_hash": "1088c63fe697445ec9ef1e15bb7310b5"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/tsconfig.base.json": {
+    "mtime": 1781271475.7946723,
+    "ast_hash": "97be52684aaa789302042e0573a0b3e1",
+    "semantic_hash": "97be52684aaa789302042e0573a0b3e1"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/vitest.config.ts": {
+    "mtime": 1781274505.3456256,
+    "ast_hash": "9567355175ee334abdb609ea2e0203e6",
+    "semantic_hash": "9567355175ee334abdb609ea2e0203e6"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/.claude/skills/create-sprites/SKILL.md": {
+    "mtime": 1781663289.842735,
+    "ast_hash": "0ee2d535e116a089ff9ad52c23caec48",
+    "semantic_hash": "0ee2d535e116a089ff9ad52c23caec48"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/.claude/skills/develop-adapters/SKILL.md": {
+    "mtime": 1781737579.5055146,
+    "ast_hash": "6996e231f75e63cdb25bbcbe6f9a1b70",
+    "semantic_hash": "6996e231f75e63cdb25bbcbe6f9a1b70"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/.claude/skills/develop-game-engine/SKILL.md": {
+    "mtime": 1781935676.8570008,
+    "ast_hash": "1d0442a9307cffc3d314b61a34578009",
+    "semantic_hash": "1d0442a9307cffc3d314b61a34578009"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/.claude/skills/develop-tui-renderer/SKILL.md": {
+    "mtime": 1781943585.5722523,
+    "ast_hash": "b287de61738c853e954dc547d466ce34",
+    "semantic_hash": "b287de61738c853e954dc547d466ce34"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/.claude/skills/maintain-content-packs/SKILL.md": {
+    "mtime": 1781943562.397083,
+    "ast_hash": "27d2a39643ba2043c993edd921c9496d",
+    "semantic_hash": "27d2a39643ba2043c993edd921c9496d"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/.claude/skills/write-wiki-docs/SKILL.md": {
+    "mtime": 1781540574.511639,
+    "ast_hash": "061982572062980b46b1446520dcd968",
+    "semantic_hash": "061982572062980b46b1446520dcd968"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/.github/dependabot.yml": {
+    "mtime": 1781271865.2311513,
+    "ast_hash": "5e0489eb73979290908d8065cefbe7f7",
+    "semantic_hash": "5e0489eb73979290908d8065cefbe7f7"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/.github/pull_request_template.md": {
+    "mtime": 1781271899.5565515,
+    "ast_hash": "bec897440a68166225fcd129729b2a81",
+    "semantic_hash": "bec897440a68166225fcd129729b2a81"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/.github/workflows/ci.yml": {
+    "mtime": 1781433189.0415556,
+    "ast_hash": "f929c235deb3ee27f5f711c87a03b229",
+    "semantic_hash": "f929c235deb3ee27f5f711c87a03b229"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/.github/workflows/codeql.yml": {
+    "mtime": 1781289549.0418491,
+    "ast_hash": "763a09078f14cb5e9de9693636ce3826",
+    "semantic_hash": "763a09078f14cb5e9de9693636ce3826"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/.github/workflows/dependency-review.yml": {
+    "mtime": 1781289549.0420358,
+    "ast_hash": "b9663f7a5c121de6a1ddc8926e87f893",
+    "semantic_hash": "b9663f7a5c121de6a1ddc8926e87f893"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/.github/workflows/release.yml": {
+    "mtime": 1782001571.2448165,
+    "ast_hash": "b34972363704e8aa27341fc2503b8952",
+    "semantic_hash": "b34972363704e8aa27341fc2503b8952"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/.github/workflows/scorecard.yml": {
+    "mtime": 1781289549.042327,
+    "ast_hash": "227834a798f794fa60fb1b17354e2d2a",
+    "semantic_hash": "227834a798f794fa60fb1b17354e2d2a"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/CLAUDE.md": {
+    "mtime": 1782085293.817188,
+    "ast_hash": "efc51f1c8a5bc371b5f5a2ea9eb32822",
+    "semantic_hash": "efc51f1c8a5bc371b5f5a2ea9eb32822"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/CONTRIBUTING.md": {
+    "mtime": 1781625536.0260885,
+    "ast_hash": "48329cb80029320599b8da09d40cda56",
+    "semantic_hash": "48329cb80029320599b8da09d40cda56"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/README.md": {
+    "mtime": 1781997575.4109645,
+    "ast_hash": "4bd6ccdc0c433a2e226b3fc0685bb94c",
+    "semantic_hash": "4bd6ccdc0c433a2e226b3fc0685bb94c"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/SECURITY.md": {
+    "mtime": 1781274573.760253,
+    "ast_hash": "b7a33dc7f9108ecd031bd0bf6ba2916b",
+    "semantic_hash": "b7a33dc7f9108ecd031bd0bf6ba2916b"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/docs/design/README.md": {
+    "mtime": 1781572607.5496151,
+    "ast_hash": "891f80ad13e9b39866fa477e8c0bc8e1",
+    "semantic_hash": "891f80ad13e9b39866fa477e8c0bc8e1"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/docs/design/architecture.md": {
+    "mtime": 1781670067.5034697,
+    "ast_hash": "2b82c1f82fcb04968cf08c768e3f02be",
+    "semantic_hash": "2b82c1f82fcb04968cf08c768e3f02be"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/docs/design/concept-and-pillars.md": {
+    "mtime": 1781402495.187516,
+    "ast_hash": "bbbad09ce9cf30d25278f8268cdef553",
+    "semantic_hash": "bbbad09ce9cf30d25278f8268cdef553"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/docs/design/dna-hash-battles.md": {
+    "mtime": 1781887222.8075771,
+    "ast_hash": "7aceb708c27a7bc2bf1cdcdc0c7e0d64",
+    "semantic_hash": "7aceb708c27a7bc2bf1cdcdc0c7e0d64"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/docs/design/evolution-grades-lineage.md": {
+    "mtime": 1781744905.208464,
+    "ast_hash": "c20192daf40f3b11f8bcfb01c74325ba",
+    "semantic_hash": "c20192daf40f3b11f8bcfb01c74325ba"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/docs/design/lifecycle-and-cycles.md": {
+    "mtime": 1781935676.8586764,
+    "ast_hash": "675004ae8a9d1f3bbd6a678815c0a661",
+    "semantic_hash": "675004ae8a9d1f3bbd6a678815c0a661"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/docs/design/roadmap-retention-backlog.md": {
+    "mtime": 1781942321.259454,
+    "ast_hash": "3615680003e8cffcd4a4b040d9bbfbe0",
+    "semantic_hash": "3615680003e8cffcd4a4b040d9bbfbe0"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/docs/design/visuals-habitats-achievements.md": {
+    "mtime": 1781943553.229407,
+    "ast_hash": "bc225f2879beee4ee2bc3953bb29060e",
+    "semantic_hash": "bc225f2879beee4ee2bc3953bb29060e"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/docs/wiki/architecture.md": {
+    "mtime": 1781945074.526334,
+    "ast_hash": "03f4252bb7fc708327a5fc0e1de2d5f5",
+    "semantic_hash": "03f4252bb7fc708327a5fc0e1de2d5f5"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/docs/wiki/game-guide.md": {
+    "mtime": 1781968056.6014223,
+    "ast_hash": "42712541504f5dd04acc7c6f88230259",
+    "semantic_hash": "42712541504f5dd04acc7c6f88230259"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/docs/wiki/getting-started.md": {
+    "mtime": 1781945057.6896927,
+    "ast_hash": "b6e7a0d138cc539899ea5a7f932a7f67",
+    "semantic_hash": "b6e7a0d138cc539899ea5a7f932a7f67"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/docs/wiki/grades-and-archive.md": {
+    "mtime": 1781945036.9299495,
+    "ast_hash": "c8d9fb6e6f2ac45d27cc6e142127a964",
+    "semantic_hash": "c8d9fb6e6f2ac45d27cc6e142127a964"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/docs/wiki/home.md": {
+    "mtime": 1781945028.2090387,
+    "ast_hash": "16f3dc46810a7d1ac3105f24c26a62c0",
+    "semantic_hash": "16f3dc46810a7d1ac3105f24c26a62c0"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/pnpm-workspace.yaml": {
+    "mtime": 1781416143.5355809,
+    "ast_hash": "9b9b4397d39a293b59f626d4cbd07887",
+    "semantic_hash": "9b9b4397d39a293b59f626d4cbd07887"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/scripts/graphify-update.sh": {
+    "mtime": 1781286246.4076312,
+    "ast_hash": "1d526cfd59d7d7b9689e03fe50e0eaea",
+    "semantic_hash": "1d526cfd59d7d7b9689e03fe50e0eaea"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/scripts/install.sh": {
+    "mtime": 1781588248.762914,
+    "ast_hash": "4d35ec6defc5a7ce151dfa84a19be61e",
+    "semantic_hash": "4d35ec6defc5a7ce151dfa84a19be61e"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/scripts/uninstall.sh": {
+    "mtime": 1781285434.9819279,
+    "ast_hash": "201536788edf2a9f46ef12e5bf4bb5c3",
+    "semantic_hash": "201536788edf2a9f46ef12e5bf4bb5c3"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/apps/cli/__tests__/init-tracking.test.ts": {
+    "mtime": 1781541891.7214222,
+    "ast_hash": "e573cc138ec3ee50208c93edce61e5b1",
+    "semantic_hash": "e573cc138ec3ee50208c93edce61e5b1"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/apps/cli/src/helpers/init-style.ts": {
+    "mtime": 1781890575.3717632,
+    "ast_hash": "5a7492a9448d1a89baec30e7f980f66b",
+    "semantic_hash": "5a7492a9448d1a89baec30e7f980f66b"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/apps/cli/src/stores/pending.ts": {
+    "mtime": 1781287481.288869,
+    "ast_hash": "a75a3d9bc419e058ef37a12329c06f16",
+    "semantic_hash": "a75a3d9bc419e058ef37a12329c06f16"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/adapters/__tests__/fixtures/opencode/storage/message/sess-aaa-111/msg-001.json": {
+    "mtime": 1781286883.3754463,
+    "ast_hash": "7a86824e96ee7a52da8bceae088217c2",
+    "semantic_hash": "7a86824e96ee7a52da8bceae088217c2"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/adapters/__tests__/fixtures/opencode/storage/message/sess-bbb-222/msg-001.json": {
+    "mtime": 1781286883.375601,
+    "ast_hash": "5fb4b7e09055f98eb8097829d0f539a6",
+    "semantic_hash": "5fb4b7e09055f98eb8097829d0f539a6"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/adapters/__tests__/opencode.test.ts": {
+    "mtime": 1781365412.2406638,
+    "ast_hash": "d27a3e4b75cd54578ffa7b271cd4edd8",
+    "semantic_hash": "d27a3e4b75cd54578ffa7b271cd4edd8"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/adapters/src/opencode/index.ts": {
+    "mtime": 1781365412.2419043,
+    "ast_hash": "e07f31385a587b60401b2d083f17982a",
+    "semantic_hash": "e07f31385a587b60401b2d083f17982a"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/adapters/src/opencode/parse.ts": {
+    "mtime": 1781286883.3767269,
+    "ast_hash": "51432319913eaefda2fddceaa69860b6",
+    "semantic_hash": "51432319913eaefda2fddceaa69860b6"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/core/__tests__/init-tracking.test.ts": {
+    "mtime": 1781569644.9612486,
+    "ast_hash": "554fc538d31bbc9f022408b9ff61a0e2",
+    "semantic_hash": "554fc538d31bbc9f022408b9ff61a0e2"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/core/src/cycle/pending.ts": {
+    "mtime": 1781544573.527408,
+    "ast_hash": "e7f55a7b2f8c4bc1feeab5e04f092ef8",
+    "semantic_hash": "e7f55a7b2f8c4bc1feeab5e04f092ef8"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/tui/__tests__/pet-placement.test.ts": {
+    "mtime": 1781366785.2725096,
+    "ast_hash": "2df5ca0e73139db4fc833596ffe8fc97",
+    "semantic_hash": "2df5ca0e73139db4fc833596ffe8fc97"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/apps/cli/src/version.ts": {
+    "mtime": 1781367919.2050335,
+    "ast_hash": "506fde6756192266f6215abbd3254163",
+    "semantic_hash": "506fde6756192266f6215abbd3254163"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/tui/src/pages/settings.ts": {
+    "mtime": 1781892758.3093264,
+    "ast_hash": "49be18da2e297d666dd57f82c785d3d9",
+    "semantic_hash": "49be18da2e297d666dd57f82c785d3d9"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/apps/cli/__tests__/init-render.test.ts": {
+    "mtime": 1781569644.9579759,
+    "ast_hash": "a62018ef0ca6adfe437cd3278ea4761a",
+    "semantic_hash": "a62018ef0ca6adfe437cd3278ea4761a"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/apps/cli/__tests__/settings.test.ts": {
+    "mtime": 1781666507.2956705,
+    "ast_hash": "26daf2ea923a9f2c893667bb1a6cee3b",
+    "semantic_hash": "26daf2ea923a9f2c893667bb1a6cee3b"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/apps/cli/src/helpers/init-render.ts": {
+    "mtime": 1781890575.3712878,
+    "ast_hash": "84d791e44f8ee5890bc288aa5cb13424",
+    "semantic_hash": "84d791e44f8ee5890bc288aa5cb13424"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/apps/cli/src/stores/settings.ts": {
+    "mtime": 1781666507.2973762,
+    "ast_hash": "b6caaca0e7feaa7a4268d25431a785bc",
+    "semantic_hash": "b6caaca0e7feaa7a4268d25431a785bc"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/scripts/set-version-from-tag.sh": {
+    "mtime": 1781367919.2051673,
+    "ast_hash": "5cf8e1bb5bb2d4bac047f57e9ed03908",
+    "semantic_hash": "5cf8e1bb5bb2d4bac047f57e9ed03908"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/tui/src/pages/pet-vitals.ts": {
+    "mtime": 1781935676.87119,
+    "ast_hash": "2a0861c695cbe4237e9ca3d94e944798",
+    "semantic_hash": "2a0861c695cbe4237e9ca3d94e944798"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/tui/src/render/menu.ts": {
+    "mtime": 1781797940.4912686,
+    "ast_hash": "c6b69429a763baa673017906ae8db520",
+    "semantic_hash": "c6b69429a763baa673017906ae8db520"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/apps/cli/__tests__/updater.test.ts": {
+    "mtime": 1781433189.0441427,
+    "ast_hash": "2e508d83aaad435123f0efc117780c58",
+    "semantic_hash": "2e508d83aaad435123f0efc117780c58"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/apps/cli/src/commands/update.ts": {
+    "mtime": 1781748620.3083165,
+    "ast_hash": "58710f7d01bff3bc24eb47a7fe61fc4e",
+    "semantic_hash": "58710f7d01bff3bc24eb47a7fe61fc4e"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/apps/cli/src/services/update-check.ts": {
+    "mtime": 1781433189.0458286,
+    "ast_hash": "9002a0b974edfba7738273154174da6d",
+    "semantic_hash": "9002a0b974edfba7738273154174da6d"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/apps/cli/src/services/updater/apply.ts": {
+    "mtime": 1781433189.0460124,
+    "ast_hash": "fdd3ea36c98146fc19b65f91d6e31b38",
+    "semantic_hash": "fdd3ea36c98146fc19b65f91d6e31b38"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/apps/cli/src/services/updater/assets.ts": {
+    "mtime": 1781433189.0461447,
+    "ast_hash": "58bb9eaab676483f68e43fec59b77ab6",
+    "semantic_hash": "58bb9eaab676483f68e43fec59b77ab6"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/apps/cli/src/services/updater/index.ts": {
+    "mtime": 1781433189.0462904,
+    "ast_hash": "3911569ff04ab12fe99c2895d9bb3e88",
+    "semantic_hash": "3911569ff04ab12fe99c2895d9bb3e88"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/apps/cli/src/services/updater/net.ts": {
+    "mtime": 1781433189.046434,
+    "ast_hash": "00b73d3a0c00222d5ae054e5f1172995",
+    "semantic_hash": "00b73d3a0c00222d5ae054e5f1172995"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/apps/cli/src/services/updater/types.ts": {
+    "mtime": 1781433189.0465882,
+    "ast_hash": "4b45b88ea8c5857bd92ab431f646aee7",
+    "semantic_hash": "4b45b88ea8c5857bd92ab431f646aee7"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/apps/cli/src/services/updater/verify.ts": {
+    "mtime": 1781433189.0467584,
+    "ast_hash": "24f95b962b44522f5249135bddbeb792",
+    "semantic_hash": "24f95b962b44522f5249135bddbeb792"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/apps/cli/src/services/updater/version.ts": {
+    "mtime": 1781433189.046902,
+    "ast_hash": "30cf440f298f651e39da3dc4df82facb",
+    "semantic_hash": "30cf440f298f651e39da3dc4df82facb"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/apps/cli/src/stores/updates.ts": {
+    "mtime": 1781433189.0474057,
+    "ast_hash": "96057277a2849381e5990aa3899c9c87",
+    "semantic_hash": "96057277a2849381e5990aa3899c9c87"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/content/tools/designs/flux.ts": {
+    "mtime": 1781663289.8582358,
+    "ast_hash": "b9a39626bc7eddfe4075011a212e1211",
+    "semantic_hash": "b9a39626bc7eddfe4075011a212e1211"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/content/tools/designs/forge.ts": {
+    "mtime": 1781666507.3067718,
+    "ast_hash": "2cd73c210f8680b649bde428ca034310",
+    "semantic_hash": "2cd73c210f8680b649bde428ca034310"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/core/__tests__/grade-odds.test.ts": {
+    "mtime": 1781539902.7930825,
+    "ast_hash": "90a75cccdae55d29f9fbb18cfe5fbdd4",
+    "semantic_hash": "90a75cccdae55d29f9fbb18cfe5fbdd4"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/core/__tests__/maturity.test.ts": {
+    "mtime": 1781539892.1920705,
+    "ast_hash": "36941eab9c9365a0a1a3a3003f4779b0",
+    "semantic_hash": "36941eab9c9365a0a1a3a3003f4779b0"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/core/src/engine/maturity.ts": {
+    "mtime": 1781535600.911414,
+    "ast_hash": "08e99ba76a4efc379dbd8cdfe9e1e1fc",
+    "semantic_hash": "08e99ba76a4efc379dbd8cdfe9e1e1fc"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/tui/src/components/divider.ts": {
+    "mtime": 1781670067.5056746,
+    "ast_hash": "c170c15c76ff2c65f3a1ac0c76ea1102",
+    "semantic_hash": "c170c15c76ff2c65f3a1ac0c76ea1102"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/tui/src/components/index.ts": {
+    "mtime": 1781943058.4983017,
+    "ast_hash": "77dda8cf7c5c62e373f3a930e6a076bd",
+    "semantic_hash": "77dda8cf7c5c62e373f3a930e6a076bd"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/tui/src/components/meter.ts": {
+    "mtime": 1781402107.118957,
+    "ast_hash": "2fc18819ce593ea48abbb60bddfd877f",
+    "semantic_hash": "2fc18819ce593ea48abbb60bddfd877f"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/tui/src/components/page.ts": {
+    "mtime": 1781797296.4552557,
+    "ast_hash": "88d6404c7de462c97a4d436582c1b163",
+    "semantic_hash": "88d6404c7de462c97a4d436582c1b163"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/scripts/check-updater-isolation.sh": {
+    "mtime": 1781433189.0518534,
+    "ast_hash": "f38f592221d4a32f2f1c08d05a2ff91e",
+    "semantic_hash": "f38f592221d4a32f2f1c08d05a2ff91e"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/.claude/skills/maintain-updater/SKILL.md": {
+    "mtime": 1781443708.3681962,
+    "ast_hash": "a7909ed05da582258a744167eb7d80b7",
+    "semantic_hash": "a7909ed05da582258a744167eb7d80b7"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/.github/workflows/sync-wiki.yml": {
+    "mtime": 1781481751.48783,
+    "ast_hash": "820471d9efe9afe89752aece13777852",
+    "semantic_hash": "820471d9efe9afe89752aece13777852"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/docs/design/auto-update.md": {
+    "mtime": 1781752359.5307562,
+    "ast_hash": "77bc8c782ace4cc1911b498e6f86a2a4",
+    "semantic_hash": "77bc8c782ace4cc1911b498e6f86a2a4"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/docs/wiki/achievements.md": {
+    "mtime": 1781968056.5715365,
+    "ast_hash": "230c2fbaa7fa4cdaacb3160cef555915",
+    "semantic_hash": "230c2fbaa7fa4cdaacb3160cef555915"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/docs/wiki/houses.md": {
+    "mtime": 1781968056.6526122,
+    "ast_hash": "33b27d4e4e40fcb0b48899e7947054c5",
+    "semantic_hash": "33b27d4e4e40fcb0b48899e7947054c5"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/docs/wiki/species.md": {
+    "mtime": 1781945033.260571,
+    "ast_hash": "c21af1739f24d54084109684dd17d9db",
+    "semantic_hash": "c21af1739f24d54084109684dd17d9db"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/docs/wiki/trinkets.md": {
+    "mtime": 1781968056.6680145,
+    "ast_hash": "359e206d0f8446342315e7fbab3aa462",
+    "semantic_hash": "359e206d0f8446342315e7fbab3aa462"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/docs/wiki/unlockables.md": {
+    "mtime": 1781968056.6753602,
+    "ast_hash": "bccffe5e2aff7faca73a4fe2551b898b",
+    "semantic_hash": "bccffe5e2aff7faca73a4fe2551b898b"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/content/tools/designs/bloom.ts": {
+    "mtime": 1781663289.8569388,
+    "ast_hash": "bd05f466f686c37d79dbed2c99381237",
+    "semantic_hash": "bd05f466f686c37d79dbed2c99381237"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/apps/cli/__tests__/migrate-dex-records.test.ts": {
+    "mtime": 1781940422.7902372,
+    "ast_hash": "d7b1ca6d37a18c464967fd759f6c1e0d",
+    "semantic_hash": "d7b1ca6d37a18c464967fd759f6c1e0d"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/apps/cli/src/stores/migrate-dex-records.ts": {
+    "mtime": 1781619664.7586863,
+    "ast_hash": "dd5369935e70265f6a01f1d361068012",
+    "semantic_hash": "dd5369935e70265f6a01f1d361068012"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/core/__tests__/dex-records.test.ts": {
+    "mtime": 1781620355.821971,
+    "ast_hash": "00e51386baecf7690ede5b9373168211",
+    "semantic_hash": "00e51386baecf7690ede5b9373168211"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/core/__tests__/dna.test.ts": {
+    "mtime": 1781890575.3729887,
+    "ast_hash": "b9eb8d71f8b8d7dd745ad3d6765767a0",
+    "semantic_hash": "b9eb8d71f8b8d7dd745ad3d6765767a0"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/core/src/dna/codec.ts": {
+    "mtime": 1781890575.373963,
+    "ast_hash": "021a40a1a94234aebcb6ae35dbf8abc3",
+    "semantic_hash": "021a40a1a94234aebcb6ae35dbf8abc3"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/core/src/dna/index.ts": {
+    "mtime": 1781890575.3742785,
+    "ast_hash": "d65be1803a46bc3bb463acc9e6dfbaaa",
+    "semantic_hash": "d65be1803a46bc3bb463acc9e6dfbaaa"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/core/src/dna/payload.ts": {
+    "mtime": 1781536456.4444237,
+    "ast_hash": "50291725cb7c8d61c4641b09cf6d55a3",
+    "semantic_hash": "50291725cb7c8d61c4641b09cf6d55a3"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/core/src/dna/registry.ts": {
+    "mtime": 1781535600.9104435,
+    "ast_hash": "4985af6487fc8f014d6d41a773461d52",
+    "semantic_hash": "4985af6487fc8f014d6d41a773461d52"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/core/src/engine/dex-records.ts": {
+    "mtime": 1781620355.971585,
+    "ast_hash": "ab53ae63b91683ba68f52c2db611468f",
+    "semantic_hash": "ab53ae63b91683ba68f52c2db611468f"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/core/src/engine/graft.ts": {
+    "mtime": 1781535600.9108992,
+    "ast_hash": "ccc23fbf97819ea30112c523658e43e8",
+    "semantic_hash": "ccc23fbf97819ea30112c523658e43e8"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/core/src/engine/snapshot.ts": {
+    "mtime": 1781535600.911522,
+    "ast_hash": "dd4b38f428ce5e5e236046903b1ae2f4",
+    "semantic_hash": "dd4b38f428ce5e5e236046903b1ae2f4"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/tui/__tests__/marquee.test.ts": {
+    "mtime": 1781569644.9625793,
+    "ast_hash": "20620bcc92bcaf2bdbb764694c17ef68",
+    "semantic_hash": "20620bcc92bcaf2bdbb764694c17ef68"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/tui/src/components/marquee.ts": {
+    "mtime": 1781569644.9630945,
+    "ast_hash": "34cbb1fbdee1d15758d30c0258591287",
+    "semantic_hash": "34cbb1fbdee1d15758d30c0258591287"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/tui/src/pages/dex-detail.ts": {
+    "mtime": 1781890575.37754,
+    "ast_hash": "6d5e9fbd4708401079d4f85b17f68565",
+    "semantic_hash": "6d5e9fbd4708401079d4f85b17f68565"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/tui/src/shell-io.ts": {
+    "mtime": 1781535600.9146504,
+    "ast_hash": "5c4cbe5d8730d855fbf615484b41a4cb",
+    "semantic_hash": "5c4cbe5d8730d855fbf615484b41a4cb"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/apps/cli/__tests__/battle.test.ts": {
+    "mtime": 1781940356.0893424,
+    "ast_hash": "869991bb73cfac918bd06960982de165",
+    "semantic_hash": "869991bb73cfac918bd06960982de165"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/apps/cli/__tests__/migrate-config.test.ts": {
+    "mtime": 1781569644.958131,
+    "ast_hash": "34bda4080415f119734b7b84838d89b6",
+    "semantic_hash": "34bda4080415f119734b7b84838d89b6"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/apps/cli/src/commands/battle.ts": {
+    "mtime": 1781940303.0025806,
+    "ast_hash": "5136e825a5b5093f19bff5b4387725bb",
+    "semantic_hash": "5136e825a5b5093f19bff5b4387725bb"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/content/content/battle.json": {
+    "mtime": 1781887222.8079789,
+    "ast_hash": "b4436f12e70cd20cd7bd84bdd772b1f3",
+    "semantic_hash": "b4436f12e70cd20cd7bd84bdd772b1f3"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/core/__tests__/battle.test.ts": {
+    "mtime": 1781887222.8090236,
+    "ast_hash": "d0bfbb6c5c975f109dd785faddb14d79",
+    "semantic_hash": "d0bfbb6c5c975f109dd785faddb14d79"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/core/src/battle/combatant.ts": {
+    "mtime": 1781890575.3732781,
+    "ast_hash": "1d7a3d6a631df7b5b4b36a709956f33c",
+    "semantic_hash": "1d7a3d6a631df7b5b4b36a709956f33c"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/core/src/battle/index.ts": {
+    "mtime": 1781887222.8100982,
+    "ast_hash": "7178bd8a6917e72d762cf0a5fab353a5",
+    "semantic_hash": "7178bd8a6917e72d762cf0a5fab353a5"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/core/src/battle/procs.ts": {
+    "mtime": 1781617444.2370048,
+    "ast_hash": "ec5882e3c07ef16cacf272cb45e9a800",
+    "semantic_hash": "ec5882e3c07ef16cacf272cb45e9a800"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/core/src/battle/seed.ts": {
+    "mtime": 1781887222.8106165,
+    "ast_hash": "f88ecaeb4595390346e09e594a693a6e",
+    "semantic_hash": "f88ecaeb4595390346e09e594a693a6e"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/core/src/battle/simulate.ts": {
+    "mtime": 1781887222.810901,
+    "ast_hash": "009e6c1363a50b0be8da1866df8cf9bf",
+    "semantic_hash": "009e6c1363a50b0be8da1866df8cf9bf"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/core/src/battle/wheel.ts": {
+    "mtime": 1781617444.2375631,
+    "ast_hash": "2d47b31240c362ad973e3cb0c675c643",
+    "semantic_hash": "2d47b31240c362ad973e3cb0c675c643"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/tui/src/pages/battle.ts": {
+    "mtime": 1782084660.9078956,
+    "ast_hash": "cbc2cb259b40ff4153d1618a86d48740",
+    "semantic_hash": "cbc2cb259b40ff4153d1618a86d48740"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/docs/wiki/battles.md": {
+    "mtime": 1781945047.4233415,
+    "ast_hash": "ab62c935f6182a673f3923c56a7e6a86",
+    "semantic_hash": "ab62c935f6182a673f3923c56a7e6a86"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/tui/__tests__/clipboard.test.ts": {
+    "mtime": 1781619000.3257945,
+    "ast_hash": "121b420f11d142791617ece0daed847d",
+    "semantic_hash": "121b420f11d142791617ece0daed847d"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/tui/src/shell-effects.ts": {
+    "mtime": 1781618925.2786968,
+    "ast_hash": "884f798ee00eb021f8fcd650f328872e",
+    "semantic_hash": "884f798ee00eb021f8fcd650f328872e"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/tui/src/shell-input.ts": {
+    "mtime": 1782085717.6725113,
+    "ast_hash": "2e9e28e72b738a2f6585c5b731b11f2a",
+    "semantic_hash": "2e9e28e72b738a2f6585c5b731b11f2a"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/tui/__tests__/dex-constellation.test.ts": {
+    "mtime": 1781674068.8984694,
+    "ast_hash": "20c742987c2621c785b7d2e92dd5f974",
+    "semantic_hash": "20c742987c2621c785b7d2e92dd5f974"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/tui/src/pages/dex-sky.ts": {
+    "mtime": 1781680993.3690398,
+    "ast_hash": "63d60300255d6ddce20626ef31e59c54",
+    "semantic_hash": "63d60300255d6ddce20626ef31e59c54"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/tui/src/render/tiles.ts": {
+    "mtime": 1781624027.6379128,
+    "ast_hash": "b33c389c81636a2806725c9555c9f857",
+    "semantic_hash": "b33c389c81636a2806725c9555c9f857"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/.claude/settings.json": {
+    "mtime": 1781667290.7537718,
+    "ast_hash": "be25696f7a1ce73922bf4c6b96b816ac",
+    "semantic_hash": "be25696f7a1ce73922bf4c6b96b816ac"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/apps/cli/__tests__/subcell.test.ts": {
+    "mtime": 1781691826.8950398,
+    "ast_hash": "60f252521f9a615825e5f942956bb4d6",
+    "semantic_hash": "60f252521f9a615825e5f942956bb4d6"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/apps/cli/src/services/subcell.ts": {
+    "mtime": 1781691803.1975029,
+    "ast_hash": "10e80530e488cbbccf275f7a77b01243",
+    "semantic_hash": "10e80530e488cbbccf275f7a77b01243"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/tui/src/render/octant-table.ts": {
+    "mtime": 1781663289.8627372,
+    "ast_hash": "d5554532be6a2715fb88723384106623",
+    "semantic_hash": "d5554532be6a2715fb88723384106623"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/tui/__tests__/interaction.test.ts": {
+    "mtime": 1782085717.6720502,
+    "ast_hash": "ec9d7a3ba04b26c1230df9f537918289",
+    "semantic_hash": "ec9d7a3ba04b26c1230df9f537918289"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/.impeccable/hook.cache.json": {
+    "mtime": 1782083833.875145,
+    "ast_hash": "88ddc50cdb58907cf7b4f518a1bae5b5",
+    "semantic_hash": "88ddc50cdb58907cf7b4f518a1bae5b5"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/core/src/engine/reconcile.ts": {
+    "mtime": 1781737579.5190418,
+    "ast_hash": "e5830a16dfb6eea96a1e49791c53be8e",
+    "semantic_hash": "e5830a16dfb6eea96a1e49791c53be8e"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/apps/cli/__tests__/statusline.test.ts": {
+    "mtime": 1781748620.307757,
+    "ast_hash": "4d61f2a1d6e387d2e5427158e6b899b8",
+    "semantic_hash": "4d61f2a1d6e387d2e5427158e6b899b8"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/apps/cli/src/commands/statusline.ts": {
+    "mtime": 1781748620.3081658,
+    "ast_hash": "6fdb5a0457a31a27a8537b898d7826c8",
+    "semantic_hash": "6fdb5a0457a31a27a8537b898d7826c8"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/apps/cli/src/stores/usage.ts": {
+    "mtime": 1781737579.5095322,
+    "ast_hash": "61743e1f73c2934961457bdb7775b2ff",
+    "semantic_hash": "61743e1f73c2934961457bdb7775b2ff"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/core/__tests__/house-salt.test.ts": {
+    "mtime": 1781744905.2093945,
+    "ast_hash": "110520045e70da8b6870a8f670f8f8d2",
+    "semantic_hash": "110520045e70da8b6870a8f670f8f8d2"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/tui/__tests__/battle-setup.test.ts": {
+    "mtime": 1781887222.8124344,
+    "ast_hash": "eecdaa4d06dbf93c2688ae7768bb50a7",
+    "semantic_hash": "eecdaa4d06dbf93c2688ae7768bb50a7"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/tui/src/pages/battle-setup.ts": {
+    "mtime": 1782085849.3002696,
+    "ast_hash": "77eb0c469b61402c031a769ebbf29b61",
+    "semantic_hash": "77eb0c469b61402c031a769ebbf29b61"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/tui/src/pages/achievements.ts": {
+    "mtime": 1781943480.1991103,
+    "ast_hash": "13fa25a061d6b1d2b7a4c98208ef5876",
+    "semantic_hash": "13fa25a061d6b1d2b7a4c98208ef5876"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/tui/src/pages/unlockables.ts": {
+    "mtime": 1781943480.2160807,
+    "ast_hash": "ef6f713edd0335eff98197a08fd8339e",
+    "semantic_hash": "ef6f713edd0335eff98197a08fd8339e"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/core/src/battle/mechanics.ts": {
+    "mtime": 1781887222.810326,
+    "ast_hash": "a34e61bb40cfa99a46ed815fbee68344",
+    "semantic_hash": "a34e61bb40cfa99a46ed815fbee68344"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/apps/cli/src/commands/tamer.ts": {
+    "mtime": 1781890575.370282,
+    "ast_hash": "47ca39f3989b39a75a4ddbccd0b9cd5c",
+    "semantic_hash": "47ca39f3989b39a75a4ddbccd0b9cd5c"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/core/__tests__/tamer.test.ts": {
+    "mtime": 1781890575.373108,
+    "ast_hash": "0820f627b5d9a80195c9f97c8e909860",
+    "semantic_hash": "0820f627b5d9a80195c9f97c8e909860"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/core/src/engine/tamer.ts": {
+    "mtime": 1781942179.6772008,
+    "ast_hash": "0a6e1f41a6ca0d0711a2119d32f3d025",
+    "semantic_hash": "0a6e1f41a6ca0d0711a2119d32f3d025"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/core/__tests__/reborn-forecast.test.ts": {
+    "mtime": 1781935676.8673239,
+    "ast_hash": "885e21d3e3976374fb380371c02dd0c7",
+    "semantic_hash": "885e21d3e3976374fb380371c02dd0c7"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/tui/src/components/modal.ts": {
+    "mtime": 1781935676.8708682,
+    "ast_hash": "474db7069e8795c7eb113160b0ec67c3",
+    "semantic_hash": "474db7069e8795c7eb113160b0ec67c3"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/tui/src/shell-modal.ts": {
+    "mtime": 1781935676.8724952,
+    "ast_hash": "d6d47f15606f5b16de563bba1a13745d",
+    "semantic_hash": "d6d47f15606f5b16de563bba1a13745d"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/core/__tests__/battle-feats.test.ts": {
+    "mtime": 1781942411.146639,
+    "ast_hash": "002b503fb17ea780927782d78d24a986",
+    "semantic_hash": "002b503fb17ea780927782d78d24a986"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/core/src/engine/battle-record.ts": {
+    "mtime": 1781940694.257046,
+    "ast_hash": "7e7c8163c24cafda82618ef21e4bd147",
+    "semantic_hash": "7e7c8163c24cafda82618ef21e4bd147"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/apps/cli/demo-shell.ts": {
+    "mtime": 1781968056.7174401,
+    "ast_hash": "c2069ef31f5dea84b43c98fb56591470",
+    "semantic_hash": "c2069ef31f5dea84b43c98fb56591470"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/tui/src/components/tabs.ts": {
+    "mtime": 1781943043.6109807,
+    "ast_hash": "ae71eb2bf237d59e9700c03a436ef096",
+    "semantic_hash": "ae71eb2bf237d59e9700c03a436ef096"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/scripts/demo/README.md": {
+    "mtime": 1781948367.3369725,
+    "ast_hash": "1ef814331fa89d2f1738c8baf546305a",
+    "semantic_hash": "1ef814331fa89d2f1738c8baf546305a"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/docs/assets/battle-vs.png": {
+    "mtime": 1781948307.0089462,
+    "ast_hash": "08dd9a4e01959dbdb69eca7724f1e2fc",
+    "semantic_hash": "08dd9a4e01959dbdb69eca7724f1e2fc"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/docs/assets/dex-constellation.png": {
+    "mtime": 1781948307.006395,
+    "ast_hash": "4a3f4a273530bc9cc83f43a87f596a13",
+    "semantic_hash": "4a3f4a273530bc9cc83f43a87f596a13"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/docs/assets/readme-shell.webp": {
+    "mtime": 1781967880.4927747,
+    "ast_hash": "292d80c28336502d83de979c5dece58c",
+    "semantic_hash": "292d80c28336502d83de979c5dece58c"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/docs/assets/shell-tour.webp": {
+    "mtime": 1781967783.5988305,
+    "ast_hash": "4374bb531cd3e8c9c854eda5ce230da4",
+    "semantic_hash": "4374bb531cd3e8c9c854eda5ce230da4"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/docs/index.html": {
+    "mtime": 1781999529.0544536,
+    "ast_hash": "883fea5bc97222289986a03790493456",
+    "semantic_hash": "883fea5bc97222289986a03790493456"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/docs/assets/social-card.png": {
+    "mtime": 1781999308.4599361,
+    "ast_hash": "45e87ff7a1d33f2fefec256906c4d017",
+    "semantic_hash": "45e87ff7a1d33f2fefec256906c4d017"
+  },
+  "/Users/zivkong/Documents/Claude/Projects/Token Tamers/repositories/token-tamers/packages/tui/src/pages/battle-setup-draw.ts": {
+    "mtime": 1782085817.9270072,
+    "ast_hash": "b58c50081367bff575f3d5d16cb52b33",
+    "semantic_hash": "b58c50081367bff575f3d5d16cb52b33"
+  }
+}
